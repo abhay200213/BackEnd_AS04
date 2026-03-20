@@ -1,2 +1,6 @@
 node_modules/
 dist/
+src/logs/*.log
+*.log
+.env
+serviceAccountKey.json

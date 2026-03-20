@@ -1,4 +1,14 @@
 {
+  "name": "backend-as04",
+  "version": "1.0.0",
+  "description": "High-Risk Loan Application Monitoring System for PiXELL-River Financial",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "jest"
+  },
   "dependencies": {
     "cors": "^2.8.6",
     "express": "^5.2.1",
